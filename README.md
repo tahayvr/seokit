@@ -1,4 +1,4 @@
-# SeoKit
+# SeoKit (WIP)
 
 > Dev tool for dynamic social media image generation and SEO
 
