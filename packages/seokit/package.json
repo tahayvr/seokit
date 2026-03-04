@@ -57,7 +57,7 @@
     "@hono/node-server": "^1.19.5",
     "chokidar": "^4.0.3",
     "commander": "^14.0.2",
-    "hono": "^4.10.3",
+    "hono": "^4.12.4",
     "html-react-parser": "^5.2.7",
     "react": "^19.2.0",
     "satori": "^0.18.3",
