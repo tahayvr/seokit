@@ -54,7 +54,7 @@
   },
   "homepage": "https://github.com/tahayvr/seokit#readme",
   "dependencies": {
-    "@hono/node-server": "^1.19.5",
+    "@hono/node-server": "^1.19.10",
     "chokidar": "^4.0.3",
     "commander": "^14.0.2",
     "hono": "^4.10.3",
