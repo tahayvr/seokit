@@ -61,7 +61,7 @@
   "devDependencies": {
     "@sveltejs/kit": "^2.47.3",
     "@types/node": "^24.9.1",
-    "svelte": "^5.42.1",
+    "svelte": "^5.53.5",
     "tsup": "^8.5.0",
     "typescript": "^5.9.3"
   }
